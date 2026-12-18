@@ -1,5 +1,5 @@
 {
 	"name": "brucep/wp-plugin-maintenance-mode",
     "type": "wordpress-plugin",
-    "license": "MIT",
+    "license": "MIT"
 }
